@@ -17,8 +17,9 @@ mixin.memory.memory_reserve = true
 * `mixin.random` - A collection of tweaks relating to random number generation
   * `mixin.random.entity` (true) - Replaces all references of Random in Entity with my implementation
   * `mixin.random.generators` (false) - Replaces many RNGs with my implementation of ThreadLocalRandom
-     > **WARNING:** Enabling this optimization will currently crash your game due to ThreadLocalRandom issues
   * `mixin.random.math` (true) - Replaces all references of Random in MathHelper with my implementation
+  * `mixin.random.unsafe` (false) - Enables Unsafe seed setting on ThreadLocalRandom to enable vanilla parity
+    > **WARNING:** Enabling this can potentially cause serious issues, crashes, and/or severely hurt performance
   * `mixin.random.world` (true) - Replaces all references of Random in World with my implementation
 
 * `mixin.threading` - A collection of tweaks relating to async or multithreaded methods
