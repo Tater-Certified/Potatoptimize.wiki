@@ -15,6 +15,12 @@ mixin.memory.memory_reserve = true
      > **WARNING:** Enabling this optimization may lead to crashes if not enough ram is dedicated on startup with -Xms
 
 * `mixin.random` - A collection of tweaks relating to random number generation
-  * `mixin.random` (true) - Optimizes many RNGs throughout Minecraft's entire codebase by strictly using Xoroshiro's RNG with some optimized algorithms
+  * `mixin.random.entity` (true) - Replaces all references of Random in Entity with my implementation
+  * `mixin.random.generators` (false) - Replaces many RNGs with my implementation of ThreadLocalRandom
+     > **WARNING:** Enabling this optimization will currently crash your game due to ThreadLocalRandom issues
+  * `mixin.random.math` (true) - Replaces all references of Random in MathHelper with my implementation
+  * `mixin.random.world` (true) - Replaces all references of Random in World with my implementation
 
-
+* `mixin.threading` - A collection of tweaks relating to async or multithreaded methods
+  * `mixin.threading.client_tick` (true) - Moves lots of logic off the Render Thread to reduce load
+  * `mixin.threading.paletted_container` (true) - Removes a lot of locks in PalettedContainer, replacing them with "synchronized"
