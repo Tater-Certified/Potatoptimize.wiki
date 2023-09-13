@@ -9,6 +9,7 @@ mixin.memory.memory_reserve = true
   * `mixin.entity.bat` (true) - Skips checking light levels if the pre-spawn attempt fails
   * `mixin.entity.collisions` (true) - Optimizes large entity collisions in portals by removing very tedious checks (pre 1.20 behavior)
   * `mixin.entity.halloween` (true) - Instead of checking for Halloween every spawn attempt, the check is put on a timer
+  * `mixin.entity.navigation` (true) - Stop checking for blocks to pathfind to if riding a non-controllable entity
   * `mixin.entity.spawning` (true) - Removes useless distance checks and removes checking for nether fortresses if not in the nether
   * `mixin.entity.statistics` (true) - Tracks time-based statistics at an interval rather than every tick
   * `mixin.entity.ticking` (true) - Removes ticking stingers and arrows in mobs that cannot have these projectiles in them
@@ -27,6 +28,11 @@ mixin.memory.memory_reserve = true
   * `mixin.random.unsafe` (false) - Enables Unsafe seed setting on ThreadLocalRandom to enable vanilla parity
     > **WARNING:** Enabling this can potentially cause serious issues, crashes, and/or severely hurt performance
   * `mixin.random.world` (true) - Replaces all references of Random in World with my implementation
+
+***
+
+* `mixin.remove` - A collection of feature removals that deviate from vanilla
+  * `mixin.remove.profiler` (false) - Removes the default JFR and vanilla profiler. This can be enabled if you use an external JFR profiler or Spark
 
 ***
 
