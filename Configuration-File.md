@@ -8,6 +8,7 @@ mixin.memory.memory_reserve = true
 * `mixin.entity` - A collection of tweaks relating to entities
   * `mixin.entity.bat` (true) - Skips checking light levels if the pre-spawn attempt fails
   * `mixin.entity.collisions` (true) - Optimizes large entity collisions in portals by removing very tedious checks (pre 1.20 behavior)
+  * `mixin.entity.fall_damage` (true) - Skips fall damage checks if the entity doesn't take fall damage
   * `mixin.entity.halloween` (true) - Instead of checking for Halloween every spawn attempt, the check is put on a timer
   * `mixin.entity.navigation` (true) - Stop checking for blocks to pathfind to if riding a non-controllable entity
   * `mixin.entity.spawning` (true) - Removes useless distance checks and removes checking for nether fortresses if not in the nether
@@ -16,9 +17,15 @@ mixin.memory.memory_reserve = true
 
 ***
 
+* `mixin.fastmath` - A collection of tweaks that makes certain math less precise, but faster
+  * `mixin.fastmath.joml` (true) - Enables JOML fast-math
+
+***
+
 * `mixin.memory` - A collection of tweaks relating to ram usage
   * `mixin.memory.memory_reserve` (false) - Removes the MemoryReserve. This sacrifices stability for lower ram usage
      > **WARNING:** Enabling this optimization may lead to crashes if not enough ram is dedicated on startup with -Xms
+
 ***
 
 * `mixin.random` - A collection of tweaks relating to random number generation
@@ -46,5 +53,6 @@ mixin.memory.memory_reserve = true
   * `mixin.threading.entity_ticking` (false) - Attempts to multithread entity ticking
     > **WARNING** Enabling this will cause many crashes; This is a WIP!!!
   * `mixin.threading.paletted_container` (true) - Removes a lot of locks in PalettedContainer, replacing them with "synchronized"
+    > **NOTICE** This should be disabled if you plan to play with c2me!
   * `mixin.threading.world_thread_safe` (false) - Makes certain aspects of World more thread-safe
     > **NOTICE** This is not enabled as it is useless without threaded entity ticking enabled
