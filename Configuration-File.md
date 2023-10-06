@@ -1,7 +1,10 @@
 # Configuration for the Potatoptimize
 ## You can override the default config via the `potatoptimize.properties` file found in the config folder
 ```properties Example potatoptimize.properties
+// Enables all optimizations related to entities
 mixin.entity = false
+
+// Enables only the specified optimization
 mixin.memory.memory_reserve = true
 ```
 # A list of configurations:
@@ -14,9 +17,9 @@ mixin.memory.memory_reserve = true
   * `mixin.entity.bat` (true) - Skips checking light levels if the pre-spawn attempt fails
   * `mixin.entity.collisions` (true) - Optimizes large entity collisions in portals by removing very tedious checks (pre 1.20 behavior)
   * `mixin.entity.fall_damage` (true) - Skips fall damage checks if the entity doesn't take fall damage
-  * `mixin.entity.halloween` (false) - Instead of checking for Halloween every spawn attempt, the check is put on a timer
-    > **WARNING:** This optimization is currently broken
+  * `mixin.entity.halloween` (true) - Instead of checking for Halloween every spawn attempt, the check is put on a timer
   * `mixin.entity.navigation` (true) - Stop checking for blocks to pathfind to if riding a non-controllable entity
+  * `mixin.entity.pathfinding` (true) - Stops pathfinding from spamming errors and stalling the server
   * `mixin.entity.spawning` (true) - Removes useless distance checks and removes checking for nether fortresses if not in the nether
   * `mixin.entity.statistics` (true) - Tracks time-based statistics at an interval rather than every tick
   * `mixin.entity.ticking` (true) - Removes ticking stingers and arrows in mobs that cannot have these projectiles in them
@@ -28,9 +31,17 @@ mixin.memory.memory_reserve = true
 
 ***
 
+* `mixin.item` - A collection of tweaks that optimize different aspects of items
+  * `mixin.item.map_chunk_loading` (true) - Prevents maps from loading unloaded chunks to update colors
+  * `mixin.item.treasure_map_lookup` (true) - Optimizes the treasure map locator
+
+***
+
 * `mixin.logic` - A collection of tweaks that optimize core logic in Minecraft
+  * `mixin.logic.chunk_query` (true) - Allows getting WorldChunks only if they are loaded
   * `mixin.logic.reduce_ray_casting` (true) - Skips ray casting if the block is air
   * `mixin.logic.fast_rotations` (true) - Skips a ton of checks that would never be possible anyways
+  * `mixin.logic.fast_bits_blockpos` (true) - Inlines many variables and reduces computational load
 
 ***
 
@@ -42,7 +53,7 @@ mixin.memory.memory_reserve = true
 
 * `mixin.random` - A collection of tweaks relating to random number generation
   * `mixin.random.entity` (true) - Replaces all references of Random in Entity with my implementation
-  * `mixin.random.generators` (false) - Replaces many RNGs with my implementation of ThreadLocalRandom
+  * `mixin.random.generators` (true) - Replaces many RNGs with my implementation of ThreadLocalRandom
   * `mixin.random.math` (true) - Replaces all references of Random in MathHelper with my implementation
   * `mixin.random.unsafe` (false) - Enables Unsafe seed setting on ThreadLocalRandom to enable vanilla parity
     > **WARNING:** Enabling this can potentially cause serious issues, crashes, and/or severely hurt performance
@@ -63,9 +74,9 @@ mixin.memory.memory_reserve = true
 * `mixin.threading` - A collection of tweaks relating to async or multithreaded methods
   * `mixin.threading.client_tick` (true) - Moves lots of logic off the Render Thread to reduce load
   * `mixin.threading.entity_ticking` (false) - Attempts to multithread entity ticking
-    > **WARNING** Enabling this will cause many crashes; This is a WIP!!!
+    > **WARNING:** Enabling this will cause many crashes; This is a WIP!!!
   * `mixin.threading.paletted_container` (true) - Removes a lot of locks in PalettedContainer, replacing them with "synchronized"
-    > **NOTICE** This should be disabled if you plan to play with c2me!
+    > **NOTICE:** This should be disabled if you plan to play with c2me!
 
 ***
 
