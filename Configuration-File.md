@@ -7,14 +7,18 @@ mixin.entity = false
 // Enables only the specified optimization
 mixin.memory.memory_reserve = true
 ```
+***
+
 # A list of configurations:
+
 * `mixin.block_entity` - A collection of tweaks relating to block entities
-  * `mixin.chest.chest_chunk_loading` (true) - Prevents double chests from loading chunks
+  * `mixin.block.chest_chunk_loading` (true) - Prevents double chests from loading chunks
   * `mixin.block_entity.sign_ticking` (true) - Prevents ticking signs as it is useless
 
 ***
 
 * `mixin.entity` - A collection of tweaks relating to entities
+  * `mixin.entity.armor_stand` (true) - Skips underwater breathing calculations
   * `mixin.entity.bat` (true) - Skips checking light levels if the pre-spawn attempt fails
   * `mixin.entity.bee` (false) - Prevents bees from loading chunks at their hive (WIP)
   * `mixin.entity.collisions` (true) - Optimizes large entity collisions in portals by removing very tedious checks (pre 1.20 behavior)
@@ -42,10 +46,11 @@ mixin.memory.memory_reserve = true
 
 * `mixin.logic` - A collection of tweaks that optimize core logic in Minecraft
   * `mixin.logic.chunk_query` (true) - Allows getting WorldChunks only if they are loaded
-  * `mixin.logic.reduce_ray_casting` (true) - Skips ray casting if the block is air
-  * `mixin.logic.fast_rotations` (true) - Skips a ton of checks that would never be possible anyways
+  * `mixin.logic.data_bits` (true) - Optimizes signed integers in PackedIntArrays
   * `mixin.logic.fast_bits_blockpos` (true) - Inlines many variables and reduces computational load
+  * `mixin.logic.fast_rotations` (true) - Skips a ton of checks that would never be possible anyways
   * `mixin.logic.main_thread` (true) - Tweaks resource values and Thread type to improve performance
+  * `mixin.logic.reduce_ray_casting` (true) - Skips ray casting if the block is air
 
 ***
 
