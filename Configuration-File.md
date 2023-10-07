@@ -9,12 +9,14 @@ mixin.memory.memory_reserve = true
 ```
 # A list of configurations:
 * `mixin.block_entity` - A collection of tweaks relating to block entities
+  * `mixin.chest.chest_chunk_loading` (true) - Prevents double chests from loading chunks
   * `mixin.block_entity.sign_ticking` (true) - Prevents ticking signs as it is useless
 
 ***
 
 * `mixin.entity` - A collection of tweaks relating to entities
   * `mixin.entity.bat` (true) - Skips checking light levels if the pre-spawn attempt fails
+  * `mixin.entity.bee` (false) - Prevents bees from loading chunks at their hive (WIP)
   * `mixin.entity.collisions` (true) - Optimizes large entity collisions in portals by removing very tedious checks (pre 1.20 behavior)
   * `mixin.entity.fall_damage` (true) - Skips fall damage checks if the entity doesn't take fall damage
   * `mixin.entity.halloween` (true) - Instead of checking for Halloween every spawn attempt, the check is put on a timer
@@ -23,6 +25,7 @@ mixin.memory.memory_reserve = true
   * `mixin.entity.spawning` (true) - Removes useless distance checks and removes checking for nether fortresses if not in the nether
   * `mixin.entity.statistics` (true) - Tracks time-based statistics at an interval rather than every tick
   * `mixin.entity.ticking` (true) - Removes ticking stingers and arrows in mobs that cannot have these projectiles in them
+  * `mixin.entity.villager` (true) - Prevents villagers from loading chunks at their beds
 
 ***
 
@@ -42,6 +45,7 @@ mixin.memory.memory_reserve = true
   * `mixin.logic.reduce_ray_casting` (true) - Skips ray casting if the block is air
   * `mixin.logic.fast_rotations` (true) - Skips a ton of checks that would never be possible anyways
   * `mixin.logic.fast_bits_blockpos` (true) - Inlines many variables and reduces computational load
+  * `mixin.logic.main_thread` (true) - Tweaks resource values and Thread type to improve performance
 
 ***
 
@@ -83,3 +87,8 @@ mixin.memory.memory_reserve = true
 * `mixin.unstream` - A collection of tweaks that remove the Stream API from Minecraft's code
   * `mixin.unstream.nearest_item` (true) - Removes Stream API in nearest item gather
   * `mixin.unstream.pathfinding` (true) - Removes Stream API in node pathfinding
+
+***
+
+* `mixin.world` - A collection of tweaks that optimizes different aspects of World
+  * `mixin.world.explosion` (true) - Optimizes the Fluid calculations with explosions
