@@ -51,6 +51,8 @@ mixin.memory.memory_reserve = true
   * `mixin.logic.fast_rotations` (true) - Skips a ton of checks that would never be possible anyways
   * `mixin.logic.main_thread` (true) - Tweaks resource values and Thread type to improve performance
   * `mixin.logic.reduce_ray_casting` (true) - Skips ray casting if the block is air
+  * `mixin.logic.var_int` (true) - Sets a specific size of VarInts
+  * `mixin.logic.worker_thread` (true) - Replaces worker threads with a more optimized variant
 
 ***
 
@@ -84,8 +86,6 @@ mixin.memory.memory_reserve = true
   * `mixin.threading.client_tick` (true) - Moves lots of logic off the Render Thread to reduce load
   * `mixin.threading.entity_ticking` (false) - Attempts to multithread entity ticking
     > **WARNING:** Enabling this will cause many crashes; This is a WIP!!!
-  * `mixin.threading.paletted_container` (true) - Removes a lot of locks in PalettedContainer, replacing them with "synchronized"
-    > **NOTICE:** This should be disabled if you plan to play with c2me!
 
 ***
 
@@ -96,4 +96,5 @@ mixin.memory.memory_reserve = true
 ***
 
 * `mixin.world` - A collection of tweaks that optimizes different aspects of World
-  * `mixin.world.explosion` (true) - Optimizes the Fluid calculations with explosions
+  * `mixin.world.explosion` (true) - Optimizes the Fluid calculations with explosions and caches explosion strength
+    > **WARNING:** There is currently a bug that makes tnt not propel other tnt
