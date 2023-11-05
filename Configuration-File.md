@@ -24,6 +24,7 @@ mixin.memory.memory_reserve = true
   * `mixin.entity.collisions` (true) - Optimizes large entity collisions in portals by removing very tedious checks (pre 1.20 behavior)
   * `mixin.entity.fall_damage` (true) - Skips fall damage checks if the entity doesn't take fall damage
   * `mixin.entity.halloween` (true) - Instead of checking for Halloween every spawn attempt, the check is put on a timer
+  * `mixin.entity.item_merging` (true) - Split items into different lists for optimization purposes
   * `mixin.entity.navigation` (true) - Stop checking for blocks to pathfind to if riding a non-controllable entity
   * `mixin.entity.pathfinding` (true) - Stops pathfinding from spamming errors and stalling the server
   * `mixin.entity.spawning` (true) - Removes useless distance checks and removes checking for nether fortresses if not in the nether
@@ -35,6 +36,7 @@ mixin.memory.memory_reserve = true
 
 * `mixin.fastmath` - A collection of tweaks that makes certain math less precise, but faster
   * `mixin.fastmath.joml` (true) - Enables JOML fast-math
+  * `mixin.fastmat.rounding` (true) - Enables an almost exact rounding alternative that is 1.1x faster
 
 ***
 
@@ -92,9 +94,11 @@ mixin.memory.memory_reserve = true
 * `mixin.unstream` - A collection of tweaks that remove the Stream API from Minecraft's code
   * `mixin.unstream.nearest_item` (true) - Removes Stream API in nearest item gather
   * `mixin.unstream.pathfinding` (true) - Removes Stream API in node pathfinding
+  * `mixin.unstream.player_movement` (true) - Removes Stream API from Player movement
 
 ***
 
 * `mixin.world` - A collection of tweaks that optimizes different aspects of World
+  * `mixin.world.biome_access` (true) - Uses predictions to improve performance
   * `mixin.world.explosion` (true) - Optimizes the Fluid calculations with explosions and caches explosion strength
     > **WARNING:** There is currently a bug that makes tnt not propel other tnt
