@@ -24,7 +24,6 @@ mixin.memory.memory_reserve = true
   * `mixin.entity.collisions` (true) - Optimizes large entity collisions in portals by removing very tedious checks (pre 1.20 behavior)
   * `mixin.entity.fall_damage` (true) - Skips fall damage checks if the entity doesn't take fall damage
   * `mixin.entity.halloween` (true) - Instead of checking for Halloween every spawn attempt, the check is put on a timer
-  * `mixin.entity.item_merging` (true) - Split items into different lists for optimization purposes
   * `mixin.entity.navigation` (true) - Stop checking for blocks to pathfind to if riding a non-controllable entity
   * `mixin.entity.pathfinding` (true) - Stops pathfinding from spamming errors and stalling the server
   * `mixin.entity.spawning` (true) - Removes useless distance checks and removes checking for nether fortresses if not in the nether
