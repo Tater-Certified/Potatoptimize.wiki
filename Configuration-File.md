@@ -58,8 +58,11 @@ mixin.memory.memory_reserve = true
 ***
 
 * `mixin.memory` - A collection of tweaks relating to ram usage
+  * `mixin.memory.map_dedupe` (true) - Reduces advancement class allocations
   * `mixin.memory.memory_reserve` (false) - Removes the MemoryReserve. This sacrifices stability for lower ram usage
      > **WARNING:** Enabling this optimization may lead to crashes if not enough ram is dedicated on startup with -Xms
+  * `mixin.memory.reduce_alloc` (true) - Reduces generic object allocations
+  * `mixin.memory.reduce_random` (false) - Compacts most Random instances into a single static instance. This sacrifices speed for lower ram usage
 
 ***
 
@@ -99,5 +102,5 @@ mixin.memory.memory_reserve = true
 
 * `mixin.world` - A collection of tweaks that optimizes different aspects of World
   * `mixin.world.biome_access` (true) - Uses predictions to improve performance
-  * `mixin.world.explosion` (true) - Optimizes the Fluid calculations with explosions and caches explosion strength
-    > **WARNING:** There is currently a bug that makes tnt not propel other tnt
+  * `mixin.world.farmland` (true) - Optimizes nearby fluid searching
+  * `mixin.world.explosion` (true) - Optimizes the Fluid calculations with explosions
