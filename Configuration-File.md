@@ -30,6 +30,7 @@ mixin.memory.memory_reserve = true
   * `mixin.entity.statistics` (true) - Tracks time-based statistics at an interval rather than every tick
   * `mixin.entity.ticking` (true) - Removes ticking stingers and arrows in mobs that cannot have these projectiles in them
   * `mixin.entity.villager` (true) - Prevents villagers from loading chunks at their beds
+  * `mixin.entity.villager_task` (true) - Merges all villager tasks and limits how long they can take
 
 ***
 
@@ -51,6 +52,7 @@ mixin.memory.memory_reserve = true
   * `mixin.logic.fast_bits_blockpos` (true) - Inlines many variables and reduces computational load
   * `mixin.logic.fast_rotations` (true) - Skips a ton of checks that would never be possible anyways
   * `mixin.logic.main_thread` (true) - Tweaks resource values and Thread type to improve performance
+  * `mixin.logic.recipe_manager` (true) - Makes Recipe Manager use an Array
   * `mixin.logic.reduce_ray_casting` (true) - Skips ray casting if the block is air
   * `mixin.logic.var_int` (true) - Sets a specific size of VarInts
   * `mixin.logic.worker_thread` (true) - Replaces worker threads with a more optimized variant
@@ -90,6 +92,8 @@ mixin.memory.memory_reserve = true
   * `mixin.threading.client_tick` (true) - Moves lots of logic off the Render Thread to reduce load
   * `mixin.threading.entity_ticking` (false) - Attempts to multithread entity ticking
     > **WARNING:** Enabling this will cause many crashes; This is a WIP!!!
+  * `mixin.threading.explosions` (false) - Attempts to make explosions async
+    > **WARNING:** Enabling this will cause the game to crash; This is a WIP!!!
 
 ***
 
@@ -97,6 +101,7 @@ mixin.memory.memory_reserve = true
   * `mixin.unstream.nearest_item` (true) - Removes Stream API in nearest item gather
   * `mixin.unstream.pathfinding` (true) - Removes Stream API in node pathfinding
   * `mixin.unstream.player_movement` (true) - Removes Stream API from Player movement
+  * `mixin.unstream.recipe_manager` (true) - Removes Stream API from Recipe Manager
 
 ***
 
