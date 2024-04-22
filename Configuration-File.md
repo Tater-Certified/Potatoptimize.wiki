@@ -20,7 +20,7 @@ mixin.memory.memory_reserve = true
 * `mixin.entity` - A collection of tweaks relating to entities
   * `mixin.entity.armor_stand` (true) - Skips underwater breathing calculations
   * `mixin.entity.bat` (true) - Skips checking light levels if the pre-spawn attempt fails
-  * `mixin.entity.bee` (false) - Prevents bees from loading chunks at their hive (WIP)
+  * `mixin.entity.bee` (true) - Prevents bees from loading chunks at their hive (WIP)
   * `mixin.entity.collisions` (true) - Optimizes large entity collisions in portals by removing very tedious checks (pre 1.20 behavior)
   * `mixin.entity.fall_damage` (true) - Skips fall damage checks if the entity doesn't take fall damage
   * `mixin.entity.halloween` (true) - Instead of checking for Halloween every spawn attempt, the check is put on a timer
