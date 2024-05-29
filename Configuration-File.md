@@ -1,11 +1,11 @@
 # Configuration for the Potatoptimize
 ## You can override the default config via the `potatoptimize.properties` file found in the config folder
 ```properties Example potatoptimize.properties
-// Enables all optimizations related to entities
-mixin.entity = false
+// At the moment you cannot disable an entire package. This will be implemented eventually!
+mixin.memory = false
 
-// Enables only the specified optimization
-mixin.memory.memory_reserve = true
+// You must disable a specific optimization like this:
+mixin.memory.memory_reserve = false
 ```
 ***
 
