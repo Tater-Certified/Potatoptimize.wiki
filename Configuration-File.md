@@ -36,7 +36,7 @@ mixin.memory.memory_reserve = true
 
 * `mixin.fastmath` - A collection of tweaks that makes certain math less precise, but faster
   * `mixin.fastmath.joml` (true) - Enables JOML fast-math
-  * `mixin.fastmat.rounding` (true) - Enables an almost exact rounding alternative that is 1.1x faster
+  * `mixin.fastmath.rounding` (true) - Enables an almost exact rounding alternative that is 1.1x faster
 
 ***
 
