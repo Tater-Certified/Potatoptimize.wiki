@@ -47,13 +47,13 @@ mixin.memory.memory_reserve = false
 * `mixin.entity.spawning` (true) - Removes useless distance checks and removes checking for nether fortresses if not in the nether
   * Added: `mc1.20.4-dev.1`
 * `mixin.entity.speed` (true) - **TODO**
-  * Added: `mc1.20.4-dev.1`; Removed: 
+  * Added: `mc1.20.4-dev.1`
 * `mixin.entity.statistics` (true) - Tracks time-based statistics at an interval rather than every tick
   * Added: `mc1.20.4-dev.1`
 * `mixin.entity.suffocation` (true) - **TODO**
-  * Added: `mc1.20.4-dev.1`; Removed:
+  * Added: `mc1.20.4-dev.1`
 * `mixin.entity.teleport` (true) - **TODO**
-  * Added: `mc1.20.4-dev.1`; Removed:
+  * Added: `mc1.20.4-dev.1`
 * `mixin.entity.ticking` (true) - Removes ticking stingers and arrows in mobs that cannot have these projectiles in them
   * Added: `mc1.20.4-dev.1`
 * `mixin.entity.villager` (true) - Prevents villagers from loading chunks at their beds
@@ -63,7 +63,7 @@ mixin.memory.memory_reserve = false
 ***
 ## `mixin.fastmath` - A collection of tweaks that makes certain math less precise, but faster
 * `mixin.fastmath.intrinsic` (true) - Uses intrinsic when possible
-  * Added: `mc1.20.4-dev.1`; Removed:
+  * Added: `mc1.20.4-dev.1`
 * `mixin.fastmath.joml` (true) - Enables JOML fast-math
   * Added: `mc1.20.4-dev.1`
 * `mixin.fastmath.rounding` (true) - Enables an almost exact rounding alternative that is 1.1x faster
@@ -87,7 +87,7 @@ mixin.memory.memory_reserve = false
 * `mixin.logic.fast_rotations` (true) - Skips a ton of checks that would never be possible anyways
   * Added: `mc1.20.4-dev.1`
 * `mixin.logic.json` (true) - **TODO**
-  * Added: `mc1.20.4-dev.1`; Removed:
+  * Added: `mc1.20.4-dev.1`
 * `mixin.logic.main_thread` (true) - Tweaks resource values and Thread type to improve performance
   * Added: `mc1.20.4-dev.1`
 * `mixin.logic.recipe_manager` (true) - Makes Recipe Manager use an Array
@@ -168,17 +168,17 @@ mixin.memory.memory_reserve = false
 * `mixin.unstream.player_movement` (true) - Removes Stream API from Player movement
   * Added: `mc1.20.4-dev.1`
 * `mixin.unstream.tacs` (true) - Removes Stream API from ThreadedAnvilChunkStorage
-  * Added: `mc1.20.4-dev.1`; Removed:
+  * Added: `mc1.20.4-dev.1`
 * `mixin.unstream.recipe_manager` (true) - Removes Stream API from Recipe Manager
 
 ***
 ## `mixin.world` - A collection of tweaks that optimizes different aspects of World
 * `mixin.world.blending` (true) - **TODO**
-  * Added: `mc1.20.4-dev.1`; Removed: 
+  * Added: `mc1.20.4-dev.1`
 * `mixin.world.biome_access` (true) - Uses predictions to improve performance
   * Added: `mc1.20.4-dev.1`
 * `mixin.world.farmland` (true) - Optimizes nearby fluid searching
 * `mixin.world.explosion` (true) - Optimizes the Fluid calculations with explosions
   * Added: `mc1.20.4-dev.1`
 * `mixin.world.saving` (true) - **TODO**
-  * Added: `mc1.20.4-dev.1`; Removed:
+  * Added: `mc1.20.4-dev.1`
