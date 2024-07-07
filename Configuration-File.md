@@ -62,12 +62,21 @@ mixin.memory.memory_reserve = false
 
 ***
 ## `mixin.fastmath` - A collection of tweaks that makes certain math less precise, but faster
+* `mixin.fastmath.general` (true) - Faster implementations of methods in MathHelper
+  * Added: `mc1.21-0.0.1-dev.3`
 * `mixin.fastmath.intrinsic` (true) - Uses intrinsic when possible
   * Added: `mc1.20.4-dev.1`
 * `mixin.fastmath.joml` (true) - Enables JOML fast-math
   * Added: `mc1.20.4-dev.1`
 * `mixin.fastmath.rounding` (true) - Enables an almost exact rounding alternative that is 1.1x faster
   * Added: `mc1.20.4-dev.1`
+* `mixin.fastmath.vec` (true) - Rewrites parts of vectors to make them slightly quicker
+  * Added: `mc1.21-0.0.1-dev.3`
+
+***
+## `mixin.feature` - A collection of features provided by the mod that can help reduce lag in specific use cases
+* `mixin.feature.interaction_limiter` (false) - Cancels player interactions if they are being sent to quickly
+  * Added: `mc1.21-0.0.1-dev.3`
 
 ***
 ## `mixin.item` - A collection of tweaks that optimize different aspects of items
@@ -118,9 +127,9 @@ mixin.memory.memory_reserve = false
 ***
 ## `mixin.random` - A collection of tweaks relating to random number generation 
 * `mixin.random.creation` (true) - **TODO**
-  * Added: `mc1.20.4-dev.1`; Removed:
-* `mixin.random.entity` (true) - Replaces all references of Random in Entity with my implementation
   * Added: `mc1.20.4-dev.1`
+* `mixin.random.entity` (true) - Replaces all references of Random in Entity with my implementation
+  * Added: `mc1.20.4-dev.1`; Removed: `mc1.21-0.0.1-dev.4`
 * `mixin.random.generators` (true) - Replaces many RNGs with my implementation of ThreadLocalRandom
   * Added: `mc1.20.4-dev.1`
 * `mixin.random.math` (true) - Replaces all references of Random in MathHelper with my implementation
@@ -155,9 +164,14 @@ mixin.memory.memory_reserve = false
   > **WARNING:** Enabling this will cause many crashes; This is a WIP!!!
 * `mixin.unstable.explosion_packets` (false) - Removes packets sent to the client during explosions, significantly improving performance
   * Added: `mc1.21-0.0.1-dev.1`
+* `mixin.unstable.explosion_throttle` (false) - Cancels explosions if the servers crosses 60 mspt
+  * Added: `mc1.21-0.0.1-dev.3`
 * `mixin.unstable.reduce_random` (false) - Compacts most Random instances into a single static instance. This sacrifices speed for lower ram usage
-  * Added: `mc1.20.4-dev.1`
+  * Added: `mc1.20.4-dev.1`; Removed: `mc1.21-0.0.1-dev.4`
   > **WARNING:** Enabling this will cause multiple visual oddities such as glitchy item rendering
+* `mixin.unstable.sound` (false) - Removes sound from being sent via packets (the client should be in charge of sounds)
+  * Added: `mc1.21-0.0.1-dev.3`
+  > **WARNING:** Enabling this will cause crashes whenever sound is played. This is WIP!
 
 ***
 ## `mixin.unstream` - A collection of tweaks that remove the Stream API from Minecraft's code
