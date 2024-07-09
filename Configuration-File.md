@@ -134,6 +134,8 @@ mixin.memory.memory_reserve = false
   * Added: `mc1.20.4-dev.1`
 * `mixin.random.math` (true) - Replaces all references of Random in MathHelper with my implementation
   * Added: `mc1.20.4-dev.1`
+* `mixin.random.slime` (true) - Moves slime chunk randomness to the WorldChunk class to reduce calculations
+  * Added: `mc1.21-0.0.1-dev.5`
 * `mixin.random.unsafe` (false) - Enables Unsafe seed setting on ThreadLocalRandom to enable vanilla parity
   * Added: `mc1.20.4-dev.1`
   > **WARNING:** Enabling this can potentially cause serious issues, crashes, and/or severely hurt performance
