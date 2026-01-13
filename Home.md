@@ -1,4 +1,4 @@
 # Welcome to the Potatoptimize wiki!
-## This mod is a collection of miscellaneous optimizations that may not maintain vanilla parity! 
+This mod is a collection of miscellaneous optimizations of my own and from Paper forks. 
 
-**NOTE:** The wiki is updated for the latest 0.0.1 build. A 2.0.0 wiki rewrite is happening behind the scenes!
+**Note**: Some optimizations may be labelled as `experimental`. Enable them at your own risk!
